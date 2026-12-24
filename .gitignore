@@ -1,0 +1,21 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+tsconfig.tsbuildinfo
+
+# Test artifacts
+test-results/
+playwright-report/
+blob-report/
+coverage/
+
+# Local env & logs
+.env
+.env.*
+*.log
+
+# OS / editor metadata
+.DS_Store
+Thumbs.db
